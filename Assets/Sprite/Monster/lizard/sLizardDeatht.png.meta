@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 8512a8d1ab160e2459697cfbcb1f4101
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1262739123293108041
+    second: sLizardDeatht_0
+  - first:
+      213: -6590428118574846918
+    second: sLizardDeatht_1
+  - first:
+      213: -9210792166429057675
+    second: sLizardDeatht_2
+  - first:
+      213: 1853213544258132051
+    second: sLizardDeatht_3
+  - first:
+      213: -5478680864907260675
+    second: sLizardDeatht_4
+  - first:
+      213: 4448056536709198439
+    second: sLizardDeatht_5
+  - first:
+      213: -7697900280669969233
+    second: sLizardDeatht_6
+  - first:
+      213: 3675392470852110125
+    second: sLizardDeatht_7
+  - first:
+      213: -6437266720638281293
+    second: sLizardDeatht_8
+  - first:
+      213: -7829415862449159032
+    second: sLizardDeatht_9
+  - first:
+      213: 7401089955153990295
+    second: sLizardDeatht_10
+  - first:
+      213: -6518056549371636629
+    second: sLizardDeatht_11
+  - first:
+      213: 397450826521003525
+    second: sLizardDeatht_12
+  - first:
+      213: -2962654849568315814
+    second: sLizardDeatht_13
+  - first:
+      213: -2634316638234335931
+    second: sLizardDeatht_14
+  - first:
+      213: 6999460051824499314
+    second: sLizardDeatht_15
+  - first:
+      213: -772725327427740515
+    second: sLizardDeatht_16
+  - first:
+      213: -6913377299815295435
+    second: sLizardDeatht_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sLizardDeatht_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 93
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947bfd7da86268110800000000000000
+      internalID: 1262739123293108041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 93
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ca9923b881a84a0800000000000000
+      internalID: -6590428118574846918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 93
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d9b045351bc2080800000000000000
+      internalID: -9210792166429057675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 112
+        width: 52
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358d27656efe7b910800000000000000
+      internalID: 1853213544258132051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 72
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc0979d7c0d7f3b0800000000000000
+      internalID: -5478680864907260675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_5
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 67
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762f7637adbaabd30800000000000000
+      internalID: 4448056536709198439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_6
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 65
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4694eda709b2590800000000000000
+      internalID: -7697900280669969233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 78
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27094baafd910330800000000000000
+      internalID: 3675392470852110125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 46
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b959ef060c3aa6a0800000000000000
+      internalID: -6437266720638281293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 61
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884c8ef41c3585390800000000000000
+      internalID: -7829415862449159032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 46
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7925aaff914f5b660800000000000000
+      internalID: 7401089955153990295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_11
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 65
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b649bcc3a163b85a0800000000000000
+      internalID: -6518056549371636629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_12
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 46
+        width: 57
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5064872cb67048500800000000000000
+      internalID: 397450826521003525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_13
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 46
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5664637c1982e6d0800000000000000
+      internalID: -2962654849568315814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 60
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545242889f6017bd0800000000000000
+      internalID: -2634316638234335931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_15
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a598815d3132160800000000000000
+      internalID: 6999460051824499314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_16
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 0
+        width: 61
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cd8b5a86ab645f0800000000000000
+      internalID: -772725327427740515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardDeatht_17
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536924679ffbe00a0800000000000000
+      internalID: -6913377299815295435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sLizardDeatht_0: 1262739123293108041
+      sLizardDeatht_1: -6590428118574846918
+      sLizardDeatht_10: 7401089955153990295
+      sLizardDeatht_11: -6518056549371636629
+      sLizardDeatht_12: 397450826521003525
+      sLizardDeatht_13: -2962654849568315814
+      sLizardDeatht_14: -2634316638234335931
+      sLizardDeatht_15: 6999460051824499314
+      sLizardDeatht_16: -772725327427740515
+      sLizardDeatht_17: -6913377299815295435
+      sLizardDeatht_2: -9210792166429057675
+      sLizardDeatht_3: 1853213544258132051
+      sLizardDeatht_4: -5478680864907260675
+      sLizardDeatht_5: 4448056536709198439
+      sLizardDeatht_6: -7697900280669969233
+      sLizardDeatht_7: 3675392470852110125
+      sLizardDeatht_8: -6437266720638281293
+      sLizardDeatht_9: -7829415862449159032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2899 @@
+fileFormatVersion: 2
+guid: a0f485e66e73c3440923d9666d3d1d17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2247079934792992800
+    second: map2 1_0
+  - first:
+      213: -2655391097691640335
+    second: map2 1_1
+  - first:
+      213: 8739425338206752727
+    second: map2 1_2
+  - first:
+      213: 2545297135486395543
+    second: map2 1_3
+  - first:
+      213: -8266653220795333199
+    second: map2 1_4
+  - first:
+      213: 3687657135161818995
+    second: map2 1_5
+  - first:
+      213: 7779239342085976743
+    second: map2 1_6
+  - first:
+      213: 5687857996823829096
+    second: map2 1_7
+  - first:
+      213: 1944730904094077205
+    second: map2 1_8
+  - first:
+      213: 3951925264471663502
+    second: map2 1_9
+  - first:
+      213: 6588613721555656317
+    second: map2 1_10
+  - first:
+      213: 6046865120678698791
+    second: map2 1_11
+  - first:
+      213: 1440512799533521543
+    second: map2 1_12
+  - first:
+      213: -3716300631011046479
+    second: map2 1_13
+  - first:
+      213: -5634609143664675369
+    second: map2 1_14
+  - first:
+      213: -4092552727751382359
+    second: map2 1_15
+  - first:
+      213: -6870956677886307657
+    second: map2 1_16
+  - first:
+      213: 1356390852785316419
+    second: map2 1_17
+  - first:
+      213: 8116453070910922397
+    second: map2 1_18
+  - first:
+      213: -3413060057421110205
+    second: map2 1_19
+  - first:
+      213: 2651788451502107479
+    second: map2 1_20
+  - first:
+      213: -6959765448414436260
+    second: map2 1_21
+  - first:
+      213: -6667317316566787282
+    second: map2 1_22
+  - first:
+      213: -6226793177970027286
+    second: map2 1_23
+  - first:
+      213: -8026284807933877740
+    second: map2 1_24
+  - first:
+      213: -3201468952087820778
+    second: map2 1_25
+  - first:
+      213: -257114407228546072
+    second: map2 1_26
+  - first:
+      213: -842454395714268923
+    second: map2 1_27
+  - first:
+      213: -80735868034995437
+    second: map2 1_28
+  - first:
+      213: -70305391322020523
+    second: map2 1_29
+  - first:
+      213: -6310934839978129174
+    second: map2 1_30
+  - first:
+      213: -7588389098514109307
+    second: map2 1_31
+  - first:
+      213: -6213953633536550252
+    second: map2 1_32
+  - first:
+      213: 2454139030554741665
+    second: map2 1_33
+  - first:
+      213: 9164112025948642133
+    second: map2 1_34
+  - first:
+      213: -1576014134693029089
+    second: map2 1_35
+  - first:
+      213: 7545198466500284689
+    second: map2 1_36
+  - first:
+      213: -5075470379611494472
+    second: map2 1_37
+  - first:
+      213: 5657349139412063923
+    second: map2 1_38
+  - first:
+      213: -4714753879028587415
+    second: map2 1_39
+  - first:
+      213: 3938014158665469661
+    second: map2 1_40
+  - first:
+      213: -9112070393993424474
+    second: map2 1_41
+  - first:
+      213: 8029338589888150452
+    second: map2 1_42
+  - first:
+      213: -8336317759112537123
+    second: map2 1_43
+  - first:
+      213: 4857416231284030193
+    second: map2 1_44
+  - first:
+      213: -3689909207493171704
+    second: map2 1_45
+  - first:
+      213: -2247473798068640984
+    second: map2 1_46
+  - first:
+      213: 372130719439653977
+    second: map2 1_47
+  - first:
+      213: -2319587951965177422
+    second: map2 1_48
+  - first:
+      213: -8662038026756471930
+    second: map2 1_49
+  - first:
+      213: -6010266259074876237
+    second: map2 1_50
+  - first:
+      213: -4712938996339373731
+    second: map2 1_51
+  - first:
+      213: -1425931755255232565
+    second: map2 1_52
+  - first:
+      213: 9117315614567124294
+    second: map2 1_53
+  - first:
+      213: -7034824441618106015
+    second: map2 1_54
+  - first:
+      213: 5798819620711695300
+    second: map2 1_55
+  - first:
+      213: 8257278143318619296
+    second: map2 1_56
+  - first:
+      213: -135591601187439505
+    second: map2 1_57
+  - first:
+      213: 1852500846550875657
+    second: map2 1_58
+  - first:
+      213: 2929111988910014342
+    second: map2 1_59
+  - first:
+      213: 4560550848288689093
+    second: map2 1_60
+  - first:
+      213: -194470223482618226
+    second: map2 1_61
+  - first:
+      213: -7381300087103712033
+    second: map2 1_62
+  - first:
+      213: 4827721391337839311
+    second: map2 1_63
+  - first:
+      213: 9048625606838089732
+    second: map2 1_64
+  - first:
+      213: 3048742822673083
+    second: map2 1_65
+  - first:
+      213: -199912411656205409
+    second: map2 1_66
+  - first:
+      213: -1277879291952830866
+    second: map2 1_67
+  - first:
+      213: -6375369097422944897
+    second: map2 1_68
+  - first:
+      213: -8524657528563371368
+    second: map2 1_69
+  - first:
+      213: 1546499125948188628
+    second: map2 1_70
+  - first:
+      213: 4774840212427937092
+    second: map2 1_71
+  - first:
+      213: 670057098540610183
+    second: map2 1_72
+  - first:
+      213: -382950854718869274
+    second: map2 1_73
+  - first:
+      213: -6463938732209891768
+    second: map2 1_74
+  - first:
+      213: 8974925610441977010
+    second: map2 1_75
+  - first:
+      213: 6189222115037104207
+    second: map2 1_76
+  - first:
+      213: -919918140804795098
+    second: map2 1_77
+  - first:
+      213: -5531985060233603331
+    second: map2 1_78
+  - first:
+      213: 5878867141969950837
+    second: map2 1_79
+  - first:
+      213: 6780928616684688722
+    second: map2 1_80
+  - first:
+      213: 7466221801268073514
+    second: map2 1_81
+  - first:
+      213: 3838652092108950781
+    second: map2 1_82
+  - first:
+      213: -1200236243898852494
+    second: map2 1_83
+  - first:
+      213: -4065395653056385211
+    second: map2 1_84
+  - first:
+      213: -6628767609332930025
+    second: map2 1_85
+  - first:
+      213: 8321919890570185100
+    second: map2 1_86
+  - first:
+      213: 850952427832214562
+    second: map2 1_87
+  - first:
+      213: -3280647837353530705
+    second: map2 1_88
+  - first:
+      213: -4764730719217571150
+    second: map2 1_89
+  - first:
+      213: 1824669805150823645
+    second: map2 1_90
+  - first:
+      213: -8463371667442396196
+    second: map2 1_91
+  - first:
+      213: -1472609739696876427
+    second: map2 1_92
+  - first:
+      213: 6772766536713496337
+    second: map2 1_93
+  - first:
+      213: 9121230584607830363
+    second: map2 1_94
+  - first:
+      213: -6081842029878553570
+    second: map2 1_95
+  - first:
+      213: 1214685104144647998
+    second: map2 1_96
+  - first:
+      213: 2998258961933982919
+    second: map2 1_97
+  - first:
+      213: 3021163744602325041
+    second: map2 1_98
+  - first:
+      213: -1085210684081819368
+    second: map2 1_99
+  - first:
+      213: 4937467857727708493
+    second: map2 1_100
+  - first:
+      213: 1991868602981716613
+    second: map2 1_101
+  - first:
+      213: 6574386172431898763
+    second: map2 1_102
+  - first:
+      213: 6413184475461904884
+    second: map2 1_103
+  - first:
+      213: -779122146634565324
+    second: map2 1_104
+  - first:
+      213: -2843202924094708878
+    second: map2 1_105
+  - first:
+      213: 2727765255238051632
+    second: map2 1_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: map2 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 767
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e771c074b4c0d0e0800000000000000
+      internalID: -2247079934792992800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1019
+        width: 34
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdea529dd7262bd0800000000000000
+      internalID: -2655391097691640335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_2
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 735
+        width: 546
+        height: 289
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df8cd8aa0da84970800000000000000
+      internalID: 8739425338206752727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_3
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 927
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7946c785246b25320800000000000000
+      internalID: 2545297135486395543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_4
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 895
+        width: 258
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5c72db1b2f64d80800000000000000
+      internalID: -8266653220795333199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_5
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 887
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f31ca50a03d2330800000000000000
+      internalID: 3687657135161818995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_6
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 873
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a237c727f865fb60800000000000000
+      internalID: 7779239342085976743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_7
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 875
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a9c8966b45fee40800000000000000
+      internalID: 5687857996823829096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_8
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 881
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511704224721dfa10800000000000000
+      internalID: 1944730904094077205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_9
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 583
+        width: 189
+        height: 289
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83a9bff61f08d630800000000000000
+      internalID: 3951925264471663502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_10
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 824
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ed69395457f6b50800000000000000
+      internalID: 6588613721555656317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_11
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 843
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fd0c22ac7cae350800000000000000
+      internalID: 6046865120678698791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_12
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 758
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a599e42cabdf310800000000000000
+      internalID: 1440512799533521543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_13
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 773
+        width: 249
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbc602144c0d6cc0800000000000000
+      internalID: -3716300631011046479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_14
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 739
+        width: 98
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5f2b756d8ddc1b0800000000000000
+      internalID: -5634609143664675369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 707
+        width: 33
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaa2d53af45437c0800000000000000
+      internalID: -4092552727751382359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_16
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 726
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b21d7b2e4575a0a0800000000000000
+      internalID: -6870956677886307657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 729
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342abdc4b4ed2d210800000000000000
+      internalID: 1356390852785316419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_18
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 726
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e16cfa01f63a070800000000000000
+      internalID: 8116453070910922397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_19
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 711
+        width: 130
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344275006ff52a0d0800000000000000
+      internalID: -3413060057421110205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_20
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 543
+        width: 91
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b244ffb8b0dc420800000000000000
+      internalID: 2651788451502107479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_21
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 703
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c546837f232f96f90800000000000000
+      internalID: -6959765448414436260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 511
+        width: 80
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bd93db93ee873a0800000000000000
+      internalID: -6667317316566787282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_23
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 511
+        width: 66
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae45549789cf599a0800000000000000
+      internalID: -6226793177970027286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_24
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 607
+        width: 20
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412acf40e78ec9090800000000000000
+      internalID: -8026284807933877740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_25
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 671
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6160d5f33f81293d0800000000000000
+      internalID: -3201468952087820778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_26
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 671
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3e1821fcb8e6cf0800000000000000
+      internalID: -257114407228546072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_27
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 696
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5011cfbc0300f44f0800000000000000
+      internalID: -842454395714268923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_28
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 583
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b2421e72b21eef0800000000000000
+      internalID: -80735868034995437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_29
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 639
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555c47c7e99360ff0800000000000000
+      internalID: -70305391322020523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_30
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 639
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae88776233e0b68a0800000000000000
+      internalID: -6310934839978129174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_31
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 639
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cae95e150a0b690800000000000000
+      internalID: -7588389098514109307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_32
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 639
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a5e4ed71a93c9a0800000000000000
+      internalID: -6213953633536550252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_33
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 607
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab03a9127ade0220800000000000000
+      internalID: 2454139030554741665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_34
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 639
+        width: 75
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bdd8485577d2f70800000000000000
+      internalID: 9164112025948642133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_35
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 651
+        width: 94
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b90ac9e7fd02ae0800000000000000
+      internalID: -1576014134693029089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_36
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 653
+        width: 59
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1115293770ee5b860800000000000000
+      internalID: 7545198466500284689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_37
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 639
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b76d3ba49e4099b0800000000000000
+      internalID: -5075470379611494472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_38
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 639
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b694018111f28e40800000000000000
+      internalID: 5657349139412063923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_39
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 616
+        width: 95
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9642b1da354d19eb0800000000000000
+      internalID: -4714753879028587415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_40
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 621
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddec6b74303a6a630800000000000000
+      internalID: 3938014158665469661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_41
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 575
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a11ba5214c6b8180800000000000000
+      internalID: -9112070393993424474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_42
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 575
+        width: 66
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb7e9ff7e0fd6f60800000000000000
+      internalID: 8029338589888150452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_43
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 607
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb11517a237f4c80800000000000000
+      internalID: -8336317759112537123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_44
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 575
+        width: 128
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fab6ef9352096340800000000000000
+      internalID: 4857416231284030193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_45
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 607
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8062de1302fcaccc0800000000000000
+      internalID: -3689909207493171704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_46
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 607
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823ee100d7e5fc0e0800000000000000
+      internalID: -2247473798068640984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_47
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 511
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c063eeae21a2500800000000000000
+      internalID: 372130719439653977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_48
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 543
+        width: 125
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9f6d12c0b2fcfd0800000000000000
+      internalID: -2319587951965177422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_49
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 543
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6834140ee424ac780800000000000000
+      internalID: -8662038026756471930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_50
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 551
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc735e5eae379ca0800000000000000
+      internalID: -6010266259074876237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_51
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 543
+        width: 96
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d590b1bf3f6489eb0800000000000000
+      internalID: -4712938996339373731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_52
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 543
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7001e9f92163ce0800000000000000
+      internalID: -1425931755255232565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_53
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 543
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d456fee36378e70800000000000000
+      internalID: 9117315614567124294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_54
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 543
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169fd1441784f5e90800000000000000
+      internalID: -7034824441618106015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_55
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 492
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c30619b8bb897050800000000000000
+      internalID: 5798819620711695300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_56
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 499
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a47a10f8beb79270800000000000000
+      internalID: 8257278143318619296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_57
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 479
+        width: 282
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c32b838284e1ef0800000000000000
+      internalID: -135591601187439505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_58
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 479
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e76c874b765b910800000000000000
+      internalID: 1852500846550875657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_59
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 479
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fb156b5db46a820800000000000000
+      internalID: 2929111988910014342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_60
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 479
+        width: 47
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb8a5c65d45a4f30800000000000000
+      internalID: 4560550848288689093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_61
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 479
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e7de1bc5a1d4df0800000000000000
+      internalID: -194470223482618226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_62
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 479
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd49f97bdaa509990800000000000000
+      internalID: -7381300087103712033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_63
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 479
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca1f3de6038ff240800000000000000
+      internalID: 4827721391337839311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_64
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 415
+        width: 435
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40876193c0d239d70800000000000000
+      internalID: 9048625606838089732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_65
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 447
+        width: 47
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaf4f0c0d4da0000800000000000000
+      internalID: 3048742822673083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_66
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 447
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b4a0588b4c93df0800000000000000
+      internalID: -199912411656205409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_67
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 447
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66e251fd8f044ee0800000000000000
+      internalID: -1277879291952830866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_68
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 415
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f754a1485932687a0800000000000000
+      internalID: -6375369097422944897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_69
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892fe12b42552b980800000000000000
+      internalID: -8524657528563371368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_70
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 351
+        width: 335
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d70897e2c4467510800000000000000
+      internalID: 1546499125948188628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_71
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 351
+        width: 153
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445940100e3a34240800000000000000
+      internalID: 4774840212427937092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_72
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 375
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782fdb981658c4900800000000000000
+      internalID: 670057098540610183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_73
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 363
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0bc020a3c7faaf0800000000000000
+      internalID: -382950854718869274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_74
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 368
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8469db078f97b46a0800000000000000
+      internalID: -6463938732209891768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_75
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 375
+        width: 71
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc23ff9a475d8c70800000000000000
+      internalID: 8974925610441977010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_76
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 373
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4847c2c8b884e550800000000000000
+      internalID: 6189222115037104207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_77
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 360
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62574ea235bcb33f0800000000000000
+      internalID: -919918140804795098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_78
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 359
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6120eb5e07a33b0800000000000000
+      internalID: -5531985060233603331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_79
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 127
+        width: 509
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578b5de948ee59150800000000000000
+      internalID: 5878867141969950837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_80
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 223
+        width: 40
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25595c466a2ba1e50800000000000000
+      internalID: 6780928616684688722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_81
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 223
+        width: 40
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a245cd6ab295d9760800000000000000
+      internalID: 7466221801268073514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_82
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 268
+        width: 98
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcc67e5db1a54530800000000000000
+      internalID: 3838652092108950781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_83
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 298
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b1cdbce77e75fe0800000000000000
+      internalID: -1200236243898852494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_84
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 272
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f28246130d497c0800000000000000
+      internalID: -4065395653056385211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_85
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 243
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a6813eaf2e104a0800000000000000
+      internalID: -6628767609332930025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_86
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 271
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8981be8c066d7370800000000000000
+      internalID: 8321919890570185100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_87
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 261
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22402bd79b03fcb00800000000000000
+      internalID: 850952427832214562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_88
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 107
+        width: 70
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaa36d6c2cc872d0800000000000000
+      internalID: -3280647837353530705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_89
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 223
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba25aec7a640edb0800000000000000
+      internalID: -4764730719217571150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_90
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 240
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd465603587825910800000000000000
+      internalID: 1824669805150823645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_91
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 193
+        width: 54
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd39dff2f401c8a80800000000000000
+      internalID: -8463371667442396196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_92
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 95
+        width: 163
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57456947e3d309be0800000000000000
+      internalID: -1472609739696876427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_93
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 63
+        width: 169
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117e57f0843bdfd50800000000000000
+      internalID: 6772766536713496337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_94
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 130
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b517afde3ee159e70800000000000000
+      internalID: 9121230584607830363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_95
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 127
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e145c0595e4f89ba0800000000000000
+      internalID: -6081842029878553570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_96
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 116
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e370082aaad6bd010800000000000000
+      internalID: 1214685104144647998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_97
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 417
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccd4b2f3a4fb9920800000000000000
+      internalID: 2998258961933982919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_98
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 63
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1308f4d3b645de920800000000000000
+      internalID: 3021163744602325041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_99
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 95
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81138dce1ae80f0f0800000000000000
+      internalID: -1085210684081819368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_100
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 70
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dd4c55bd8658440800000000000000
+      internalID: 4937467857727708493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 417
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5829af7e0f984ab10800000000000000
+      internalID: 1991868602981716613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_102
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 0
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b881b082469ec3b50800000000000000
+      internalID: 6574386172431898763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_103
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 38
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9e4fa4d45300950800000000000000
+      internalID: 6413184475461904884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_104
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 38
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439f43d19800035f0800000000000000
+      internalID: -779122146634565324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_105
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 0
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273abf4210aea88d0800000000000000
+      internalID: -2843202924094708878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: map2 1_106
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 0
+        width: 86
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037ed1d1c08fad520800000000000000
+      internalID: 2727765255238051632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2518e9b3c04c87b4e960f2debc306803
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      map2 1_0: -2247079934792992800
+      map2 1_1: -2655391097691640335
+      map2 1_10: 6588613721555656317
+      map2 1_100: 4937467857727708493
+      map2 1_101: 1991868602981716613
+      map2 1_102: 6574386172431898763
+      map2 1_103: 6413184475461904884
+      map2 1_104: -779122146634565324
+      map2 1_105: -2843202924094708878
+      map2 1_106: 2727765255238051632
+      map2 1_11: 6046865120678698791
+      map2 1_12: 1440512799533521543
+      map2 1_13: -3716300631011046479
+      map2 1_14: -5634609143664675369
+      map2 1_15: -4092552727751382359
+      map2 1_16: -6870956677886307657
+      map2 1_17: 1356390852785316419
+      map2 1_18: 8116453070910922397
+      map2 1_19: -3413060057421110205
+      map2 1_2: 8739425338206752727
+      map2 1_20: 2651788451502107479
+      map2 1_21: -6959765448414436260
+      map2 1_22: -6667317316566787282
+      map2 1_23: -6226793177970027286
+      map2 1_24: -8026284807933877740
+      map2 1_25: -3201468952087820778
+      map2 1_26: -257114407228546072
+      map2 1_27: -842454395714268923
+      map2 1_28: -80735868034995437
+      map2 1_29: -70305391322020523
+      map2 1_3: 2545297135486395543
+      map2 1_30: -6310934839978129174
+      map2 1_31: -7588389098514109307
+      map2 1_32: -6213953633536550252
+      map2 1_33: 2454139030554741665
+      map2 1_34: 9164112025948642133
+      map2 1_35: -1576014134693029089
+      map2 1_36: 7545198466500284689
+      map2 1_37: -5075470379611494472
+      map2 1_38: 5657349139412063923
+      map2 1_39: -4714753879028587415
+      map2 1_4: -8266653220795333199
+      map2 1_40: 3938014158665469661
+      map2 1_41: -9112070393993424474
+      map2 1_42: 8029338589888150452
+      map2 1_43: -8336317759112537123
+      map2 1_44: 4857416231284030193
+      map2 1_45: -3689909207493171704
+      map2 1_46: -2247473798068640984
+      map2 1_47: 372130719439653977
+      map2 1_48: -2319587951965177422
+      map2 1_49: -8662038026756471930
+      map2 1_5: 3687657135161818995
+      map2 1_50: -6010266259074876237
+      map2 1_51: -4712938996339373731
+      map2 1_52: -1425931755255232565
+      map2 1_53: 9117315614567124294
+      map2 1_54: -7034824441618106015
+      map2 1_55: 5798819620711695300
+      map2 1_56: 8257278143318619296
+      map2 1_57: -135591601187439505
+      map2 1_58: 1852500846550875657
+      map2 1_59: 2929111988910014342
+      map2 1_6: 7779239342085976743
+      map2 1_60: 4560550848288689093
+      map2 1_61: -194470223482618226
+      map2 1_62: -7381300087103712033
+      map2 1_63: 4827721391337839311
+      map2 1_64: 9048625606838089732
+      map2 1_65: 3048742822673083
+      map2 1_66: -199912411656205409
+      map2 1_67: -1277879291952830866
+      map2 1_68: -6375369097422944897
+      map2 1_69: -8524657528563371368
+      map2 1_7: 5687857996823829096
+      map2 1_70: 1546499125948188628
+      map2 1_71: 4774840212427937092
+      map2 1_72: 670057098540610183
+      map2 1_73: -382950854718869274
+      map2 1_74: -6463938732209891768
+      map2 1_75: 8974925610441977010
+      map2 1_76: 6189222115037104207
+      map2 1_77: -919918140804795098
+      map2 1_78: -5531985060233603331
+      map2 1_79: 5878867141969950837
+      map2 1_8: 1944730904094077205
+      map2 1_80: 6780928616684688722
+      map2 1_81: 7466221801268073514
+      map2 1_82: 3838652092108950781
+      map2 1_83: -1200236243898852494
+      map2 1_84: -4065395653056385211
+      map2 1_85: -6628767609332930025
+      map2 1_86: 8321919890570185100
+      map2 1_87: 850952427832214562
+      map2 1_88: -3280647837353530705
+      map2 1_89: -4764730719217571150
+      map2 1_9: 3951925264471663502
+      map2 1_90: 1824669805150823645
+      map2 1_91: -8463371667442396196
+      map2 1_92: -1472609739696876427
+      map2 1_93: 6772766536713496337
+      map2 1_94: 9121230584607830363
+      map2 1_95: -6081842029878553570
+      map2 1_96: 1214685104144647998
+      map2 1_97: 2998258961933982919
+      map2 1_98: 3021163744602325041
+      map2 1_99: -1085210684081819368
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

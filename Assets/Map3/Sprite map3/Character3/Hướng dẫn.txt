@@ -1,0 +1,7 @@
+Khi cho sprite vào, slice theo đúng số lượng sprite trong sheet (ví dụ 5 cột / 1 dòng) 
+Pixel per unit là 18;
+filter mode Là point ( no filter)
+( Không rõ ở đâu thì xem trong README của map)
+
+
+Animation Có thể sẽ lệch khỏi nhân vật. Cần chỉnh Pivot của Sprite để khớp lại với nhân vật ( Dùng AI/Google để tìm cách sửa hoặc vào Sprite, có thể xem ở Sprite/Character bấm vào normal Shoot hoặc slash bật sprite editor, bấm vòa từng sprite để xem vị trí pivot tôi đã chỉnh) 

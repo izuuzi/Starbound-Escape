@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 64315dfff225283459fa5fa5e63af94e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3097681036798222887
+    second: sImpPortal_0-Sheet 1_0
+  - first:
+      213: -247238618373989709
+    second: sImpPortal_0-Sheet 1_1
+  - first:
+      213: -773234206230630784
+    second: sImpPortal_0-Sheet 1_2
+  - first:
+      213: -3126637495710481506
+    second: sImpPortal_0-Sheet 1_3
+  - first:
+      213: 1161221810170485611
+    second: sImpPortal_0-Sheet 1_4
+  - first:
+      213: -9160177192893435025
+    second: sImpPortal_0-Sheet 1_5
+  - first:
+      213: 7198429003163057935
+    second: sImpPortal_0-Sheet 1_6
+  - first:
+      213: -7854194076813877592
+    second: sImpPortal_0-Sheet 1_7
+  - first:
+      213: -2947849691537220459
+    second: sImpPortal_0-Sheet 1_8
+  - first:
+      213: -7803735956965105303
+    second: sImpPortal_0-Sheet 1_9
+  - first:
+      213: 4625109444259605578
+    second: sImpPortal_0-Sheet 1_10
+  - first:
+      213: 5901503496321677729
+    second: sImpPortal_0-Sheet 1_11
+  - first:
+      213: -8359004087688717984
+    second: sImpPortal_0-Sheet 1_12
+  - first:
+      213: 8591787832833290796
+    second: sImpPortal_0-Sheet 1_13
+  - first:
+      213: 3101110472669598750
+    second: sImpPortal_0-Sheet 1_14
+  - first:
+      213: 1475997181218144250
+    second: sImpPortal_0-Sheet 1_15
+  - first:
+      213: -712680559018677652
+    second: sImpPortal_0-Sheet 1_16
+  - first:
+      213: -328045756773622739
+    second: sImpPortal_0-Sheet 1_17
+  - first:
+      213: 1147228008008220284
+    second: sImpPortal_0-Sheet 1_18
+  - first:
+      213: 4480304510837234595
+    second: sImpPortal_0-Sheet 1_19
+  - first:
+      213: -1025589317047529406
+    second: sImpPortal_0-Sheet 1_20
+  - first:
+      213: -4906414544859929062
+    second: sImpPortal_0-Sheet 1_21
+  - first:
+      213: 2040871933915521203
+    second: sImpPortal_0-Sheet 1_22
+  - first:
+      213: -3876815036322373420
+    second: sImpPortal_0-Sheet 1_23
+  - first:
+      213: -5528106714060203375
+    second: sImpPortal_0-Sheet 1_24
+  - first:
+      213: -4906021682632766471
+    second: sImpPortal_0-Sheet 1_25
+  - first:
+      213: -6524084639853506753
+    second: sImpPortal_0-Sheet 1_26
+  - first:
+      213: -581782628986258416
+    second: sImpPortal_0-Sheet 1_27
+  - first:
+      213: -5211808398397925894
+    second: sImpPortal_0-Sheet 1_28
+  - first:
+      213: -5813449497119814135
+    second: sImpPortal_0-Sheet 1_29
+  - first:
+      213: -7496010670790853014
+    second: sImpPortal_0-Sheet 1_30
+  - first:
+      213: -799639699115611002
+    second: sImpPortal_0-Sheet 1_31
+  - first:
+      213: 1434201545583924962
+    second: sImpPortal_0-Sheet 1_32
+  - first:
+      213: -2828946304321847711
+    second: sImpPortal_0-Sheet 1_33
+  - first:
+      213: -3135168177821719347
+    second: sImpPortal_0-Sheet 1_34
+  - first:
+      213: 4575871387827839024
+    second: sImpPortal_0-Sheet 1_35
+  - first:
+      213: -5723810539995640822
+    second: sImpPortal_0-Sheet 1_36
+  - first:
+      213: 6117267777758206913
+    second: sImpPortal_0-Sheet 1_37
+  - first:
+      213: 3891257912965261172
+    second: sImpPortal_0-Sheet 1_38
+  - first:
+      213: -7194556814930989814
+    second: sImpPortal_0-Sheet 1_39
+  - first:
+      213: -440282930807539984
+    second: sImpPortal_0-Sheet 1_40
+  - first:
+      213: -5096128539450675995
+    second: sImpPortal_0-Sheet 1_41
+  - first:
+      213: 517754497823688590
+    second: sImpPortal_0-Sheet 1_42
+  - first:
+      213: 3570219305510801900
+    second: sImpPortal_0-Sheet 1_43
+  - first:
+      213: -6425478131950487351
+    second: sImpPortal_0-Sheet 1_44
+  - first:
+      213: 5040758516873768480
+    second: sImpPortal_0-Sheet 1_45
+  - first:
+      213: 462146708871809187
+    second: sImpPortal_0-Sheet 1_46
+  - first:
+      213: -1185616694662683442
+    second: sImpPortal_0-Sheet 1_47
+  - first:
+      213: -4041130776074430132
+    second: sImpPortal_0-Sheet 1_48
+  - first:
+      213: 1848474460060910105
+    second: sImpPortal_0-Sheet 1_49
+  - first:
+      213: -883179011404882381
+    second: sImpPortal_0-Sheet 1_50
+  - first:
+      213: 43587180400863209
+    second: sImpPortal_0-Sheet 1_51
+  - first:
+      213: -1912244159956659964
+    second: sImpPortal_0-Sheet 1_52
+  - first:
+      213: -5246130399043102291
+    second: sImpPortal_0-Sheet 1_53
+  - first:
+      213: 3176008198915411317
+    second: sImpPortal_0-Sheet 1_54
+  - first:
+      213: -7442932979850331820
+    second: sImpPortal_0-Sheet 1_55
+  - first:
+      213: 2708573371442700304
+    second: sImpPortal_0-Sheet 1_56
+  - first:
+      213: 7100727162818026466
+    second: sImpPortal_0-Sheet 1_57
+  - first:
+      213: 956144250923832114
+    second: sImpPortal_0-Sheet 1_58
+  - first:
+      213: -4909401366806734850
+    second: sImpPortal_0-Sheet 1_59
+  - first:
+      213: 8117549301251380976
+    second: sImpPortal_0-Sheet 1_60
+  - first:
+      213: -2198382163646845633
+    second: sImpPortal_0-Sheet 1_61
+  - first:
+      213: -3023382611233924707
+    second: sImpPortal_0-Sheet 1_62
+  - first:
+      213: 5602340396030682315
+    second: sImpPortal_0-Sheet 1_63
+  - first:
+      213: 2317021773131747943
+    second: sImpPortal_0-Sheet 1_64
+  - first:
+      213: 4694158098516636029
+    second: sImpPortal_0-Sheet 1_65
+  - first:
+      213: 904236437628105601
+    second: sImpPortal_0-Sheet 1_66
+  - first:
+      213: 8144127065224605656
+    second: sImpPortal_0-Sheet 1_67
+  - first:
+      213: -2039556006586586637
+    second: sImpPortal_0-Sheet 1_68
+  - first:
+      213: -7918469937808839624
+    second: sImpPortal_0-Sheet 1_69
+  - first:
+      213: -4288321438506798312
+    second: sImpPortal_0-Sheet 1_70
+  - first:
+      213: -2000916289821527510
+    second: sImpPortal_0-Sheet 1_71
+  - first:
+      213: -7991511742737965050
+    second: sImpPortal_0-Sheet 1_72
+  - first:
+      213: 378844768910735484
+    second: sImpPortal_0-Sheet 1_73
+  - first:
+      213: 3165876603934552231
+    second: sImpPortal_0-Sheet 1_74
+  - first:
+      213: 3671502207900739959
+    second: sImpPortal_0-Sheet 1_75
+  - first:
+      213: 8194213192060015508
+    second: sImpPortal_0-Sheet 1_76
+  - first:
+      213: 2521459764902131752
+    second: sImpPortal_0-Sheet 1_77
+  - first:
+      213: -8058264922756289997
+    second: sImpPortal_0-Sheet 1_78
+  - first:
+      213: -6583399135714578489
+    second: sImpPortal_0-Sheet 1_79
+  - first:
+      213: 6276257982492244632
+    second: sImpPortal_0-Sheet 1_80
+  - first:
+      213: 7870891564217731483
+    second: sImpPortal_0-Sheet 1_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 55
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72262d1ad7c2dfa20800000000000000
+      internalID: 3097681036798222887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 800
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba5f0959c1a19cf0800000000000000
+      internalID: -247238618373989709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 800
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e2171169be445f0800000000000000
+      internalID: -773234206230630784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 800
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9382c663c3fb94d0800000000000000
+      internalID: -3126637495710481506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_4
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bd5ac751d7d1010800000000000000
+      internalID: 1161221810170485611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63b3f1306380e080800000000000000
+      internalID: -9160177192893435025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_6
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 600
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f376a1a05f5e360800000000000000
+      internalID: 7198429003163057935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_7
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 600
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae1886b91c400390800000000000000
+      internalID: -7854194076813877592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_8
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 600
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cddace2522717d0800000000000000
+      internalID: -2947849691537220459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_9
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 600
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961e62c3e7f83b390800000000000000
+      internalID: -7803735956965105303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ce560e880bf2040800000000000000
+      internalID: 4625109444259605578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9baf2992a56e150800000000000000
+      internalID: 5901503496321677729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0699645f11adefb80800000000000000
+      internalID: -8359004087688717984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c223d8143892c3770800000000000000
+      internalID: 8591787832833290796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_14
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1417b46b8b590b20800000000000000
+      internalID: 3101110472669598750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff3cfbbd9bcb7410800000000000000
+      internalID: 1475997181218144250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_16
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a6d59becc0c16f0800000000000000
+      internalID: -712680559018677652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_17
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c1f6d4f1c827bf0800000000000000
+      internalID: -328045756773622739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_18
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e75b58bc5cbef00800000000000000
+      internalID: 1147228008008220284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_19
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab9806073d3d2e30800000000000000
+      internalID: 4480304510837234595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24052ff23ff54c1f0800000000000000
+      internalID: -1025589317047529406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sImpPortal_0-Sheet 1_21
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1660dc77f9e8ebb0800000000000000
+      internalID: -4906414544859929062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 842f85fe7f26f3047ad010e48f882851
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":200.0,"y":200.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      sImpPortal_0-Sheet 1_0: 3097681036798222887
+      sImpPortal_0-Sheet 1_1: -247238618373989709
+      sImpPortal_0-Sheet 1_10: 4625109444259605578
+      sImpPortal_0-Sheet 1_11: 5901503496321677729
+      sImpPortal_0-Sheet 1_12: -8359004087688717984
+      sImpPortal_0-Sheet 1_13: 8591787832833290796
+      sImpPortal_0-Sheet 1_14: 3101110472669598750
+      sImpPortal_0-Sheet 1_15: 1475997181218144250
+      sImpPortal_0-Sheet 1_16: -712680559018677652
+      sImpPortal_0-Sheet 1_17: -328045756773622739
+      sImpPortal_0-Sheet 1_18: 1147228008008220284
+      sImpPortal_0-Sheet 1_19: 4480304510837234595
+      sImpPortal_0-Sheet 1_2: -773234206230630784
+      sImpPortal_0-Sheet 1_20: -1025589317047529406
+      sImpPortal_0-Sheet 1_21: -4906414544859929062
+      sImpPortal_0-Sheet 1_3: -3126637495710481506
+      sImpPortal_0-Sheet 1_4: 1161221810170485611
+      sImpPortal_0-Sheet 1_5: -9160177192893435025
+      sImpPortal_0-Sheet 1_6: 7198429003163057935
+      sImpPortal_0-Sheet 1_7: -7854194076813877592
+      sImpPortal_0-Sheet 1_8: -2947849691537220459
+      sImpPortal_0-Sheet 1_9: -7803735956965105303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2366 @@
+fileFormatVersion: 2
+guid: b840bcf1158024c49960c192b1371f7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2892042410086001379
+    second: bTile16Cave_4_0
+  - first:
+      213: 2729806979649551367
+    second: bTile16Cave_4_1
+  - first:
+      213: -717124985251498201
+    second: bTile16Cave_4_2
+  - first:
+      213: 4563617596424098254
+    second: bTile16Cave_4_3
+  - first:
+      213: 6110081340549102070
+    second: bTile16Cave_4_4
+  - first:
+      213: 6769987191152692318
+    second: bTile16Cave_4_5
+  - first:
+      213: -3089333692628235974
+    second: bTile16Cave_4_6
+  - first:
+      213: -6581142725939390635
+    second: bTile16Cave_4_7
+  - first:
+      213: 7187739414389353037
+    second: bTile16Cave_4_8
+  - first:
+      213: 4125150810820417690
+    second: bTile16Cave_4_9
+  - first:
+      213: -635095782063295477
+    second: bTile16Cave_4_10
+  - first:
+      213: 7448149253891641919
+    second: bTile16Cave_4_11
+  - first:
+      213: 4349982655778358212
+    second: bTile16Cave_4_12
+  - first:
+      213: -6930809257215766637
+    second: bTile16Cave_4_13
+  - first:
+      213: -1881582403124658577
+    second: bTile16Cave_4_14
+  - first:
+      213: 4357511639945789732
+    second: bTile16Cave_4_15
+  - first:
+      213: -5904243972635930823
+    second: bTile16Cave_4_16
+  - first:
+      213: 4933515764305381173
+    second: bTile16Cave_4_17
+  - first:
+      213: 603029567020554778
+    second: bTile16Cave_4_18
+  - first:
+      213: 8638114227866189272
+    second: bTile16Cave_4_19
+  - first:
+      213: 2314391807913008820
+    second: bTile16Cave_4_20
+  - first:
+      213: -5119613189731867558
+    second: bTile16Cave_4_21
+  - first:
+      213: 842269692032253146
+    second: bTile16Cave_4_22
+  - first:
+      213: 4369206373853278396
+    second: bTile16Cave_4_23
+  - first:
+      213: -6329615128570091902
+    second: bTile16Cave_4_24
+  - first:
+      213: -7015271940537345042
+    second: bTile16Cave_4_25
+  - first:
+      213: 1313832855598468755
+    second: bTile16Cave_4_26
+  - first:
+      213: 1150072989798214483
+    second: bTile16Cave_4_27
+  - first:
+      213: 5952318897603448530
+    second: bTile16Cave_4_28
+  - first:
+      213: -7642269631983512139
+    second: bTile16Cave_4_29
+  - first:
+      213: 6539665538431307069
+    second: bTile16Cave_4_30
+  - first:
+      213: 3796732524489503748
+    second: bTile16Cave_4_31
+  - first:
+      213: 7743635103178863043
+    second: bTile16Cave_4_32
+  - first:
+      213: -8953675535471904538
+    second: bTile16Cave_4_33
+  - first:
+      213: 6336324614577773593
+    second: bTile16Cave_4_34
+  - first:
+      213: 3378052310903074015
+    second: bTile16Cave_4_35
+  - first:
+      213: -525483251297187961
+    second: bTile16Cave_4_36
+  - first:
+      213: 1550713503556661409
+    second: bTile16Cave_4_37
+  - first:
+      213: 7176788159971449306
+    second: bTile16Cave_4_38
+  - first:
+      213: -6364032844007309074
+    second: bTile16Cave_4_39
+  - first:
+      213: 4799818768908542554
+    second: bTile16Cave_4_40
+  - first:
+      213: -8110981838986067635
+    second: bTile16Cave_4_41
+  - first:
+      213: 6779486853484446232
+    second: bTile16Cave_4_42
+  - first:
+      213: 6233695559326157542
+    second: bTile16Cave_4_43
+  - first:
+      213: -8116617981915914110
+    second: bTile16Cave_4_44
+  - first:
+      213: -672113992679961906
+    second: bTile16Cave_4_45
+  - first:
+      213: -5551022552879305826
+    second: bTile16Cave_4_46
+  - first:
+      213: -1137510289764686424
+    second: bTile16Cave_4_47
+  - first:
+      213: 4317735881458290996
+    second: bTile16Cave_4_48
+  - first:
+      213: -3791893511632157853
+    second: bTile16Cave_4_49
+  - first:
+      213: 632788479190223298
+    second: bTile16Cave_4_50
+  - first:
+      213: -3278323919853442707
+    second: bTile16Cave_4_51
+  - first:
+      213: -7709413245762586388
+    second: bTile16Cave_4_52
+  - first:
+      213: 7752366638948327939
+    second: bTile16Cave_4_53
+  - first:
+      213: -6360431677850713116
+    second: bTile16Cave_4_54
+  - first:
+      213: 988320768675507501
+    second: bTile16Cave_4_55
+  - first:
+      213: -455432091955505653
+    second: bTile16Cave_4_56
+  - first:
+      213: -2636262656703085866
+    second: bTile16Cave_4_57
+  - first:
+      213: -6479799655953279071
+    second: bTile16Cave_4_58
+  - first:
+      213: 214332920100787702
+    second: bTile16Cave_4_59
+  - first:
+      213: 764794697138821946
+    second: bTile16Cave_4_60
+  - first:
+      213: -5603902536951750492
+    second: bTile16Cave_4_61
+  - first:
+      213: 1320323570632141405
+    second: bTile16Cave_4_62
+  - first:
+      213: -6881808520523798245
+    second: bTile16Cave_4_63
+  - first:
+      213: -9128010227767763464
+    second: bTile16Cave_4_64
+  - first:
+      213: -567026245625656944
+    second: bTile16Cave_4_65
+  - first:
+      213: -8255928881120134572
+    second: bTile16Cave_4_66
+  - first:
+      213: -750071536090921694
+    second: bTile16Cave_4_67
+  - first:
+      213: 8918137731331247957
+    second: bTile16Cave_4_68
+  - first:
+      213: 7324391968527266451
+    second: bTile16Cave_4_69
+  - first:
+      213: -4809524029615937461
+    second: bTile16Cave_4_70
+  - first:
+      213: -7420045303888816246
+    second: bTile16Cave_4_71
+  - first:
+      213: 8960134902534151038
+    second: bTile16Cave_4_72
+  - first:
+      213: 7119737411716704176
+    second: bTile16Cave_4_73
+  - first:
+      213: -5882357092825036263
+    second: bTile16Cave_4_74
+  - first:
+      213: 2368189485625377094
+    second: bTile16Cave_4_75
+  - first:
+      213: -6920741353633948210
+    second: bTile16Cave_4_76
+  - first:
+      213: -152326526038236294
+    second: bTile16Cave_4_77
+  - first:
+      213: 7359766229213275935
+    second: bTile16Cave_4_78
+  - first:
+      213: 3336885875600562102
+    second: bTile16Cave_4_79
+  - first:
+      213: 5243614455356579079
+    second: bTile16Cave_4_80
+  - first:
+      213: 6339605244900501376
+    second: bTile16Cave_4_81
+  - first:
+      213: 1734186120671934577
+    second: bTile16Cave_4_82
+  - first:
+      213: -9157990062461222797
+    second: bTile16Cave_4_83
+  - first:
+      213: 8129686533826442168
+    second: bTile16Cave_4_84
+  - first:
+      213: 296712499409650210
+    second: bTile16Cave_4_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bTile16Cave_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 149
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15957f20c66dd7d0800000000000000
+      internalID: -2892042410086001379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 991
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cb46f1cf832e520800000000000000
+      internalID: 2729806979649551367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 895
+        width: 150
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727f68a10a24c06f0800000000000000
+      internalID: -717124985251498201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_3
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 999
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1949d560a355f30800000000000000
+      internalID: 4563617596424098254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_4
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 926
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9fb2c4b9e5bc450800000000000000
+      internalID: 6110081340549102070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_5
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 927
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cc99e3b73d3fd50800000000000000
+      internalID: 6769987191152692318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_6
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 863
+        width: 193
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a398f32ef5b7025d0800000000000000
+      internalID: -3089333692628235974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 977
+        width: 66
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5579c342f851ba4a0800000000000000
+      internalID: -6581142725939390635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_8
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 968
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a60c44aeaffb360800000000000000
+      internalID: 7187739414389353037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 927
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a989dd37eca7f3930800000000000000
+      internalID: 4125150810820417690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_10
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 863
+        width: 122
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04b4c740cfaf27f0800000000000000
+      internalID: -635095782063295477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_11
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 901
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f325d40d8442d5760800000000000000
+      internalID: 7448149253891641919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_12
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 930
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c387c0ad2e3e5c30800000000000000
+      internalID: 4349982655778358212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_13
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 904
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f4aa993b1d0df90800000000000000
+      internalID: -6930809257215766637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_14
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 772
+        width: 194
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ef02ef5c643e5e0800000000000000
+      internalID: -1881582403124658577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_15
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 720
+        width: 226
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421499bdfbdf87c30800000000000000
+      internalID: 4357511639945789732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_16
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 863
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f4bcf8369ef0ea0800000000000000
+      internalID: -5904243972635930823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_17
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 873
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5374631e27e577440800000000000000
+      internalID: 4933515764305381173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_18
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 727
+        width: 35
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a515b32346e5800800000000000000
+      internalID: 603029567020554778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_19
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 799
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd3631af1fb0e770800000000000000
+      internalID: 8638114227866189272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_20
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 768
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be9abd461f5e1020800000000000000
+      internalID: 2314391807913008820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_21
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 769
+        width: 60
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54a0a6cdea73f8b0800000000000000
+      internalID: -5119613189731867558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 548
+        width: 353
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcf8a682d750bb00800000000000000
+      internalID: 842269692032253146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_23
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 743
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0b5e74c0a82ac30800000000000000
+      internalID: 4369206373853278396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_24
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 749
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28624a88390b828a0800000000000000
+      internalID: -6329615128570091902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_25
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 753
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb918da65fb4ae90800000000000000
+      internalID: -7015271940537345042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_26
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 584
+        width: 289
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e0f2c650cab3210800000000000000
+      internalID: 1313832855598468755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_27
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 655
+        width: 21
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ba1b67a41e5ff00800000000000000
+      internalID: 1150072989798214483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_28
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 655
+        width: 21
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de8f792082ea9250800000000000000
+      internalID: 5952318897603448530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 321
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b51edb924431f590800000000000000
+      internalID: -7642269631983512139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_30
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 424
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dcf08982f81ca50800000000000000
+      internalID: 6539665538431307069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_31
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 424
+        width: 90
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4047e557d14b0b430800000000000000
+      internalID: 3796732524489503748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_32
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 479
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1b83b491be67b60800000000000000
+      internalID: 7743635103178863043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_33
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 479
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e877120a872eb380800000000000000
+      internalID: -8953675535471904538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_34
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 415
+        width: 171
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cd8796aa52fe750800000000000000
+      internalID: 6336324614577773593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_35
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 383
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdca018dda041ee20800000000000000
+      internalID: 3378052310903074015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_36
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 415
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787830f54cb15b8f0800000000000000
+      internalID: -525483251297187961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_37
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 384
+        width: 26
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a075e727bd358510800000000000000
+      internalID: 1550713503556661409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_38
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 415
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9d357aec2199360800000000000000
+      internalID: 7176788159971449306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_39
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 415
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee08602b8d96ea7a0800000000000000
+      internalID: -6364032844007309074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 415
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52eb036db16c9240800000000000000
+      internalID: 4799818768908542554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_41
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 415
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d414793cdf0007f80800000000000000
+      internalID: -8110981838986067635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_42
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 415
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8120f5dbf53951e50800000000000000
+      internalID: 6779486853484446232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_43
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 415
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eac09b6519828650800000000000000
+      internalID: 6233695559326157542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_44
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 351
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280aa5af2fafb5f80800000000000000
+      internalID: -8116617981915914110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_45
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 372
+        width: 98
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecacdb972eb2ca6f0800000000000000
+      internalID: -672113992679961906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_46
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 319
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b6273166ec6f2b0800000000000000
+      internalID: -5551022552879305826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_47
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 287
+        width: 34
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a569321b60c630f0800000000000000
+      internalID: -1137510289764686424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_48
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 383
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431974868edabeb30800000000000000
+      internalID: 4317735881458290996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_49
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 383
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3638e0501fc706bc0800000000000000
+      internalID: -3791893511632157853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_50
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 355
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9c718e4cd18c800800000000000000
+      internalID: 632788479190223298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_51
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 326
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d692872a3cd0182d0800000000000000
+      internalID: -3278323919853442707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_52
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 351
+        width: 98
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce831abcf79a20590800000000000000
+      internalID: -7709413245762586388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_53
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 320
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302aa136260f59b60800000000000000
+      internalID: 7752366638948327939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_54
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 319
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3019786153bb7a0800000000000000
+      internalID: -6360431677850713116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_55
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 31
+        width: 135
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d6b05b08837bd00800000000000000
+      internalID: 988320768675507501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_56
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 191
+        width: 127
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06dda3eceafda9f0800000000000000
+      internalID: -455432091955505653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_57
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 191
+        width: 127
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2c59cc41d1a6bd0800000000000000
+      internalID: -2636262656703085866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_58
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 287
+        width: 75
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7d43b5b802316a0800000000000000
+      internalID: -6479799655953279071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_59
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 191
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5974eb7a679f200800000000000000
+      internalID: 214332920100787702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_60
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 287
+        width: 29
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bdf0999b81d9a00800000000000000
+      internalID: 764794697138821946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_61
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 255
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0a4195550fa32b0800000000000000
+      internalID: -5603902536951750492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_62
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 223
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aaa18ca4bb25210800000000000000
+      internalID: 1320323570632141405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_63
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 223
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b192ce9ac97ee70a0800000000000000
+      internalID: -6881808520523798245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_64
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 10
+        width: 78
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd15c36f0bc25180800000000000000
+      internalID: -9128010227767763464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_65
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 191
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099c82342a48128f0800000000000000
+      internalID: -567026245625656944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_66
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 191
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a32f5ac6c0d6d80800000000000000
+      internalID: -8255928881120134572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_67
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 159
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2254b2779e53795f0800000000000000
+      internalID: -750071536090921694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_68
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 16
+        width: 28
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fc10e240793cb70800000000000000
+      internalID: 8918137731331247957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_69
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 31
+        width: 174
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392bac760b775a560800000000000000
+      internalID: 7324391968527266451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_70
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 143
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4869048063214db0800000000000000
+      internalID: -4809524029615937461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_71
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 122
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87d664fb14b60990800000000000000
+      internalID: -7420045303888816246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_72
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 10
+        width: 29
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b9025983bc85c70800000000000000
+      internalID: 8960134902534151038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_73
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 31
+        width: 26
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7ee6734736ec260800000000000000
+      internalID: 7119737411716704176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_74
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 16
+        width: 28
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a0a20e36bad5ea0800000000000000
+      internalID: -5882357092825036263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_75
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 95
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641048b3acf7dd020800000000000000
+      internalID: 2368189485625377094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_76
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 95
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdda42186694ff90800000000000000
+      internalID: -6920741353633948210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_77
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 95
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a732f95e4d3d2edf0800000000000000
+      internalID: -152326526038236294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_78
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f176c2a4464232660800000000000000
+      internalID: 7359766229213275935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_79
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 14
+        width: 94
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7903736000f4e20800000000000000
+      internalID: 3336885875600562102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_80
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 66
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dd1a6b09f05c840800000000000000
+      internalID: 5243614455356579079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_81
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 0
+        width: 130
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0876f7ea16dcaf750800000000000000
+      internalID: 6339605244900501376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_82
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1783011b611111810800000000000000
+      internalID: 1734186120671934577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_83
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 0
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370017e2f8848e080800000000000000
+      internalID: -9157990062461222797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_84
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 0
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3700064d272d070800000000000000
+      internalID: 8129686533826442168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bTile16Cave_4_85
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 0
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2220bb732722e1400800000000000000
+      internalID: 296712499409650210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bTile16Cave_4_0: -2892042410086001379
+      bTile16Cave_4_1: 2729806979649551367
+      bTile16Cave_4_10: -635095782063295477
+      bTile16Cave_4_11: 7448149253891641919
+      bTile16Cave_4_12: 4349982655778358212
+      bTile16Cave_4_13: -6930809257215766637
+      bTile16Cave_4_14: -1881582403124658577
+      bTile16Cave_4_15: 4357511639945789732
+      bTile16Cave_4_16: -5904243972635930823
+      bTile16Cave_4_17: 4933515764305381173
+      bTile16Cave_4_18: 603029567020554778
+      bTile16Cave_4_19: 8638114227866189272
+      bTile16Cave_4_2: -717124985251498201
+      bTile16Cave_4_20: 2314391807913008820
+      bTile16Cave_4_21: -5119613189731867558
+      bTile16Cave_4_22: 842269692032253146
+      bTile16Cave_4_23: 4369206373853278396
+      bTile16Cave_4_24: -6329615128570091902
+      bTile16Cave_4_25: -7015271940537345042
+      bTile16Cave_4_26: 1313832855598468755
+      bTile16Cave_4_27: 1150072989798214483
+      bTile16Cave_4_28: 5952318897603448530
+      bTile16Cave_4_29: -7642269631983512139
+      bTile16Cave_4_3: 4563617596424098254
+      bTile16Cave_4_30: 6539665538431307069
+      bTile16Cave_4_31: 3796732524489503748
+      bTile16Cave_4_32: 7743635103178863043
+      bTile16Cave_4_33: -8953675535471904538
+      bTile16Cave_4_34: 6336324614577773593
+      bTile16Cave_4_35: 3378052310903074015
+      bTile16Cave_4_36: -525483251297187961
+      bTile16Cave_4_37: 1550713503556661409
+      bTile16Cave_4_38: 7176788159971449306
+      bTile16Cave_4_39: -6364032844007309074
+      bTile16Cave_4_4: 6110081340549102070
+      bTile16Cave_4_40: 4799818768908542554
+      bTile16Cave_4_41: -8110981838986067635
+      bTile16Cave_4_42: 6779486853484446232
+      bTile16Cave_4_43: 6233695559326157542
+      bTile16Cave_4_44: -8116617981915914110
+      bTile16Cave_4_45: -672113992679961906
+      bTile16Cave_4_46: -5551022552879305826
+      bTile16Cave_4_47: -1137510289764686424
+      bTile16Cave_4_48: 4317735881458290996
+      bTile16Cave_4_49: -3791893511632157853
+      bTile16Cave_4_5: 6769987191152692318
+      bTile16Cave_4_50: 632788479190223298
+      bTile16Cave_4_51: -3278323919853442707
+      bTile16Cave_4_52: -7709413245762586388
+      bTile16Cave_4_53: 7752366638948327939
+      bTile16Cave_4_54: -6360431677850713116
+      bTile16Cave_4_55: 988320768675507501
+      bTile16Cave_4_56: -455432091955505653
+      bTile16Cave_4_57: -2636262656703085866
+      bTile16Cave_4_58: -6479799655953279071
+      bTile16Cave_4_59: 214332920100787702
+      bTile16Cave_4_6: -3089333692628235974
+      bTile16Cave_4_60: 764794697138821946
+      bTile16Cave_4_61: -5603902536951750492
+      bTile16Cave_4_62: 1320323570632141405
+      bTile16Cave_4_63: -6881808520523798245
+      bTile16Cave_4_64: -9128010227767763464
+      bTile16Cave_4_65: -567026245625656944
+      bTile16Cave_4_66: -8255928881120134572
+      bTile16Cave_4_67: -750071536090921694
+      bTile16Cave_4_68: 8918137731331247957
+      bTile16Cave_4_69: 7324391968527266451
+      bTile16Cave_4_7: -6581142725939390635
+      bTile16Cave_4_70: -4809524029615937461
+      bTile16Cave_4_71: -7420045303888816246
+      bTile16Cave_4_72: 8960134902534151038
+      bTile16Cave_4_73: 7119737411716704176
+      bTile16Cave_4_74: -5882357092825036263
+      bTile16Cave_4_75: 2368189485625377094
+      bTile16Cave_4_76: -6920741353633948210
+      bTile16Cave_4_77: -152326526038236294
+      bTile16Cave_4_78: 7359766229213275935
+      bTile16Cave_4_79: 3336885875600562102
+      bTile16Cave_4_8: 7187739414389353037
+      bTile16Cave_4_80: 5243614455356579079
+      bTile16Cave_4_81: 6339605244900501376
+      bTile16Cave_4_82: 1734186120671934577
+      bTile16Cave_4_83: -9157990062461222797
+      bTile16Cave_4_84: 8129686533826442168
+      bTile16Cave_4_85: 296712499409650210
+      bTile16Cave_4_9: 4125150810820417690
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

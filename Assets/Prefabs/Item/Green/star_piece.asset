@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85ce30fc329aee14aabebc13c4923537, type: 3}
+  m_Name: star_piece
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: star_piece
+  itemName: Star Piece
+  description: "C\xF3 t\u1EC9 l\u1EC7 b\u1EAFn ra 1 ng\xF4i sao khi \u0111\xE1nh tr\xFAng v\xE0 gi\u1EA3m 10% th\u1EDDi gian n\u1EA1p \u0111\u1EA1n (t\u1ED1i \u0111a 40%)"
+  itemIcon: {fileID: -883251493787716371, guid: 31ca53eec4b57a440b5a76a3a06614d3, type: 3}
+  rarity: 1

@@ -1,0 +1,435 @@
+fileFormatVersion: 2
+guid: a6c154e792ce54648929419ea27b4fe3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3704884221513338717
+    second: sLightning_8_0
+  - first:
+      213: 6844305684628436994
+    second: sLightning_8_1
+  - first:
+      213: -7778578838070576136
+    second: sLightning_8_2
+  - first:
+      213: -3796968820334970238
+    second: sLightning_8_3
+  - first:
+      213: -8385511137770914425
+    second: sLightning_8_4
+  - first:
+      213: -8334102862297491350
+    second: sLightning_8_5
+  - first:
+      213: 3617141185508877248
+    second: sLightning_8_6
+  - first:
+      213: -4383069732156858854
+    second: sLightning_8_7
+  - first:
+      213: -8090609451819612089
+    second: sLightning_8_8
+  - first:
+      213: -6740211633163586176
+    second: sLightning_8_9
+  - first:
+      213: -6079352071991906687
+    second: sLightning_8_10
+  - first:
+      213: -8804967572216362109
+    second: sLightning_8_11
+  - first:
+      213: -1870433912876879114
+    second: sLightning_8_12
+  - first:
+      213: -213982895792384895
+    second: sLightning_8_13
+  - first:
+      213: 5002150833644071767
+    second: sLightning_8_14
+  - first:
+      213: 1426245474727980214
+    second: sLightning_8_15
+  - first:
+      213: 5036916769412765083
+    second: sLightning_8_16
+  - first:
+      213: -8154786862885027184
+    second: sLightning_8_17
+  - first:
+      213: -1314387591739357699
+    second: sLightning_8_18
+  - first:
+      213: -8859488966359296736
+    second: sLightning_8_19
+  - first:
+      213: -5943569499530477054
+    second: sLightning_8_20
+  - first:
+      213: 451826225781303690
+    second: sLightning_8_21
+  - first:
+      213: 3384864467246997340
+    second: sLightning_8_22
+  - first:
+      213: 6116552972197004351
+    second: sLightning_8_23
+  - first:
+      213: -8051484912895271990
+    second: sLightning_8_24
+  - first:
+      213: -8150377423461971263
+    second: sLightning_8_25
+  - first:
+      213: -5072126403630868025
+    second: sLightning_8_26
+  - first:
+      213: 109148707518952175
+    second: sLightning_8_27
+  - first:
+      213: 3870762128184528164
+    second: sLightning_8_28
+  - first:
+      213: -2682901718763241070
+    second: sLightning_8_29
+  - first:
+      213: 5736409121670719426
+    second: sLightning_8_30
+  - first:
+      213: -4105418770125338370
+    second: sLightning_8_31
+  - first:
+      213: -6887078883361910424
+    second: sLightning_8_32
+  - first:
+      213: -1810128685414114645
+    second: sLightning_8_33
+  - first:
+      213: 5129701377359018927
+    second: sLightning_8_34
+  - first:
+      213: 5944314676232926623
+    second: sLightning_8_35
+  - first:
+      213: -8696808328359610920
+    second: sLightning_8_36
+  - first:
+      213: -8524423756082922885
+    second: sLightning_8_37
+  - first:
+      213: 7076967686705990040
+    second: sLightning_8_38
+  - first:
+      213: -6922920961085331905
+    second: sLightning_8_39
+  - first:
+      213: 6488917966570224727
+    second: sLightning_8_40
+  - first:
+      213: -1872726875228370670
+    second: sLightning_8_41
+  - first:
+      213: 7004072632959352114
+    second: sLightning_8_42
+  - first:
+      213: -7018982468960866391
+    second: sLightning_8_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sLightning_8_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a07fba0e6b959cc0800000000000000
+      internalID: -3704884221513338717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208f67ae1cbdbfe50800000000000000
+      internalID: 6844305684628436994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbbe6b62cfec0490800000000000000
+      internalID: -7778578838070576136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a33b0a9f47e4bc0800000000000000
+      internalID: -3796968820334970238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d351d6c0ea0ab80800000000000000
+      internalID: -8385511137770914425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68113b4a91575c80800000000000000
+      internalID: -8334102862297491350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c321b86ebaa23230800000000000000
+      internalID: 3617141185508877248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLightning_8_7
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 100
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39215687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e16051d453c23c0800000000000000
+      internalID: -4383069732156858854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 916ed5c1a0f82c54db6b34e4838a718d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":306.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.3921568691730499},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      sLightning_8_0: -3704884221513338717
+      sLightning_8_1: 6844305684628436994
+      sLightning_8_2: -7778578838070576136
+      sLightning_8_3: -3796968820334970238
+      sLightning_8_4: -8385511137770914425
+      sLightning_8_5: -8334102862297491350
+      sLightning_8_6: 3617141185508877248
+      sLightning_8_7: -4383069732156858854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

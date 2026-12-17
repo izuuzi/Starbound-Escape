@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85ce30fc329aee14aabebc13c4923537, type: 3}
+  m_Name: light_seeker
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: light_seeker
+  itemName: Light Seeker
+  description: "T\u0103ng 10 s\xE1t th\u01B0\u01A1ng v\xE0 t\u0103ng 20% s\xE1t th\u01B0\u01A1ng l\xEAn Boss"
+  itemIcon: {fileID: 2583139855572033840, guid: f9a4a0add17006c4998b1dfdd1c9b5d7, type: 3}
+  rarity: 0

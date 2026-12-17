@@ -1,0 +1,12 @@
+Shoot 1 là đánh thường
+1 - 2 - 3 ở đây là trình tự của đòn đánh. Bấm lần thứ 1 là 1, lần 2 là 2, lần 3 là 3. Sau lần 3 thì quay về ban đầu. 
+
+Khi cho sprite vào, slice theo đúng số lượng sprite trong sheet (ví dụ 5 cột / 1 dòng) 
+Pixel per unit là 18;
+filter mode Là point ( no filter)
+( Không rõ ở đâu thì xem trong README của map)
+
+Skill của nhân vật là đi vào 1 vùng không gian khác ( tương tự với biến mất trong animation skill) Biến mất khoản 3 giây trước khi xuất hiện lại. Trong khi biến mất. Gây sát thương lên quái vật ở gần ( dùng Shoot3_0 png để làm hiệu ứng đòn đánh trên người quái) 
+
+
+Animation Có thể sẽ lệch khỏi nhân vật. Cần chỉnh Pivot của Sprite để khớp lại với nhân vật ( Dùng AI/Google để tìm cách sửa hoặc vào Sprite, có thể xem ở Sprite/Character bấm vào normal Shoot hoặc slash bật sprite editor, bấm vòa từng sprite để xem vị trí pivot tôi đã chỉnh) 

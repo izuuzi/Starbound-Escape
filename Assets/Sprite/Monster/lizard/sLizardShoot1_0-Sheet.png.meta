@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 3792cdab8ec819a4e9a42ee5def93536
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3148793289617166200
+    second: sLizardShoot1_0-Sheet_0
+  - first:
+      213: -3840753333331317696
+    second: sLizardShoot1_0-Sheet_1
+  - first:
+      213: 4759980103530572389
+    second: sLizardShoot1_0-Sheet_2
+  - first:
+      213: -8670214814248577342
+    second: sLizardShoot1_0-Sheet_3
+  - first:
+      213: -2271648974284405159
+    second: sLizardShoot1_0-Sheet_4
+  - first:
+      213: -6669764445828322834
+    second: sLizardShoot1_0-Sheet_5
+  - first:
+      213: 568838670697672358
+    second: sLizardShoot1_0-Sheet_6
+  - first:
+      213: 8842678645271643721
+    second: sLizardShoot1_0-Sheet_7
+  - first:
+      213: 1172465984903406258
+    second: sLizardShoot1_0-Sheet_8
+  - first:
+      213: 3985049808653393273
+    second: sLizardShoot1_0-Sheet_9
+  - first:
+      213: 332925656715974705
+    second: sLizardShoot1_0-Sheet_10
+  - first:
+      213: 967213307332747391
+    second: sLizardShoot1_0-Sheet_11
+  - first:
+      213: -1766346907093800271
+    second: sLizardShoot1_0-Sheet_12
+  - first:
+      213: 8913928148690483725
+    second: sLizardShoot1_0-Sheet_13
+  - first:
+      213: -399301580901452533
+    second: sLizardShoot1_0-Sheet_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 140
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fc3ca50d2c2bb20800000000000000
+      internalID: 3148793289617166200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 143
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ca3e84137e2bac0800000000000000
+      internalID: -3840753333331317696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 107
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56aedd84fa8de0240800000000000000
+      internalID: 4759980103530572389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 145
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6526e20953da780800000000000000
+      internalID: -8670214814248577342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 107
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956c5692b4b7970e0800000000000000
+      internalID: -2271648974284405159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 107
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee96fde039c3073a0800000000000000
+      internalID: -6669764445828322834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 123
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aea075d1cbe4e700800000000000000
+      internalID: 568838670697672358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 116
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946495a906187ba70800000000000000
+      internalID: 8842678645271643721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 107
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2656de99f654010800000000000000
+      internalID: 1172465984903406258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 53
+        width: 85
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d1601ffadbd4730800000000000000
+      internalID: 3985049808653393273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 53
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1385b21fe1ace9400800000000000000
+      internalID: 332925656715974705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 53
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f706995e06b3c6d00800000000000000
+      internalID: 967213307332747391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba6094b8dcac77e0800000000000000
+      internalID: -1766346907093800271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 0
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a3d085c62a4bb70800000000000000
+      internalID: 8913928148690483725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sLizardShoot1_0-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05fd18e355657af0800000000000000
+      internalID: -399301580901452533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sLizardShoot1_0-Sheet_0: 3148793289617166200
+      sLizardShoot1_0-Sheet_1: -3840753333331317696
+      sLizardShoot1_0-Sheet_10: 332925656715974705
+      sLizardShoot1_0-Sheet_11: 967213307332747391
+      sLizardShoot1_0-Sheet_12: -1766346907093800271
+      sLizardShoot1_0-Sheet_13: 8913928148690483725
+      sLizardShoot1_0-Sheet_14: -399301580901452533
+      sLizardShoot1_0-Sheet_2: 4759980103530572389
+      sLizardShoot1_0-Sheet_3: -8670214814248577342
+      sLizardShoot1_0-Sheet_4: -2271648974284405159
+      sLizardShoot1_0-Sheet_5: -6669764445828322834
+      sLizardShoot1_0-Sheet_6: 568838670697672358
+      sLizardShoot1_0-Sheet_7: 8842678645271643721
+      sLizardShoot1_0-Sheet_8: 1172465984903406258
+      sLizardShoot1_0-Sheet_9: 3985049808653393273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

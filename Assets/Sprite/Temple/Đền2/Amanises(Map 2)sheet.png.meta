@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: f9319f7a504db72479f62f3ffd65e896
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3047985659439303092
+    second: Amanises(Map 2)sheet_0
+  - first:
+      213: 7611083268436403347
+    second: Amanises(Map 2)sheet_1
+  - first:
+      213: -6513475616462628749
+    second: Amanises(Map 2)sheet_2
+  - first:
+      213: 772708992870594358
+    second: Amanises(Map 2)sheet_3
+  - first:
+      213: -3539655170646715774
+    second: Amanises(Map 2)sheet_4
+  - first:
+      213: 4283607743262770764
+    second: Amanises(Map 2)sheet_5
+  - first:
+      213: -7249235225283977382
+    second: Amanises(Map 2)sheet_6
+  - first:
+      213: 5729241883686054132
+    second: Amanises(Map 2)sheet_7
+  - first:
+      213: -4743903831625232640
+    second: Amanises(Map 2)sheet_8
+  - first:
+      213: 5692197193056493408
+    second: Amanises(Map 2)sheet_9
+  - first:
+      213: 4316779847503474087
+    second: Amanises(Map 2)sheet_10
+  - first:
+      213: -2741704594651108459
+    second: Amanises(Map 2)sheet_11
+  - first:
+      213: 2659522090521363996
+    second: Amanises(Map 2)sheet_12
+  - first:
+      213: 3495990655598142421
+    second: Amanises(Map 2)sheet_13
+  - first:
+      213: -3438553493315129317
+    second: Amanises(Map 2)sheet_14
+  - first:
+      213: -2369809996086815176
+    second: Amanises(Map 2)sheet_15
+  - first:
+      213: 3084517576807918401
+    second: Amanises(Map 2)sheet_16
+  - first:
+      213: -2992803527626191167
+    second: Amanises(Map 2)sheet_17
+  - first:
+      213: 6429909430697707468
+    second: Amanises(Map 2)sheet_18
+  - first:
+      213: 6750280629612195442
+    second: Amanises(Map 2)sheet_19
+  - first:
+      213: 8203729666929918298
+    second: Amanises(Map 2)sheet_20
+  - first:
+      213: -7741380636408138380
+    second: Amanises(Map 2)sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 200
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46b2a0113163b5d0800000000000000
+      internalID: -3047985659439303092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 200
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394221b48efff9960800000000000000
+      internalID: 7611083268436403347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 251
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378939bcf6c7b95a0800000000000000
+      internalID: -6513475616462628749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 251
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6373dca2cb639ba00800000000000000
+      internalID: 772708992870594358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_4
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 184
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2825a3e406e90eec0800000000000000
+      internalID: -3539655170646715774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 184
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c464a460c8e627b30800000000000000
+      internalID: 4283607743262770764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_6
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 200
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f13bf78fa856b90800000000000000
+      internalID: -7249235225283977382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_7
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 183
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8a56d632b528f40800000000000000
+      internalID: 5729241883686054132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_8
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 200
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f0d5379944a2eb0800000000000000
+      internalID: -4743903831625232640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_9
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 183
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f9b93403fbefe40800000000000000
+      internalID: 5692197193056493408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_10
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 118
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad6208666848eb30800000000000000
+      internalID: 4316779847503474087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_11
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 118
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ba3c4823283f9d0800000000000000
+      internalID: -2741704594651108459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_12
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 118
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1684d5204588e420800000000000000
+      internalID: 2659522090521363996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_13
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 118
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3230d8af0448030800000000000000
+      internalID: 3495990655598142421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_14
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 66
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10f5c9e0ddc740d0800000000000000
+      internalID: -3438553493315129317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_15
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 66
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83653164d5ebc1fd0800000000000000
+      internalID: -2369809996086815176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 66
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ba515c4686eca20800000000000000
+      internalID: 3084517576807918401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_17
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 66
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce0e455c0d6776d0800000000000000
+      internalID: -2992803527626191167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_18
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7cba26f80ab3950800000000000000
+      internalID: 6429909430697707468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_19
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e2c36d770ddad50800000000000000
+      internalID: 6750280629612195442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_20
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 42
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5101b6baa089d170800000000000000
+      internalID: 8203729666929918298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amanises(Map 2)sheet_21
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4753ec7a357119490800000000000000
+      internalID: -7741380636408138380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amanises(Map 2)sheet_0: -3047985659439303092
+      Amanises(Map 2)sheet_1: 7611083268436403347
+      Amanises(Map 2)sheet_10: 4316779847503474087
+      Amanises(Map 2)sheet_11: -2741704594651108459
+      Amanises(Map 2)sheet_12: 2659522090521363996
+      Amanises(Map 2)sheet_13: 3495990655598142421
+      Amanises(Map 2)sheet_14: -3438553493315129317
+      Amanises(Map 2)sheet_15: -2369809996086815176
+      Amanises(Map 2)sheet_16: 3084517576807918401
+      Amanises(Map 2)sheet_17: -2992803527626191167
+      Amanises(Map 2)sheet_18: 6429909430697707468
+      Amanises(Map 2)sheet_19: 6750280629612195442
+      Amanises(Map 2)sheet_2: -6513475616462628749
+      Amanises(Map 2)sheet_20: 8203729666929918298
+      Amanises(Map 2)sheet_21: -7741380636408138380
+      Amanises(Map 2)sheet_3: 772708992870594358
+      Amanises(Map 2)sheet_4: -3539655170646715774
+      Amanises(Map 2)sheet_5: 4283607743262770764
+      Amanises(Map 2)sheet_6: -7249235225283977382
+      Amanises(Map 2)sheet_7: 5729241883686054132
+      Amanises(Map 2)sheet_8: -4743903831625232640
+      Amanises(Map 2)sheet_9: 5692197193056493408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 918f7aa47eb5fa040a27f6587d5a3ffd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 988160034726926320
+    second: Bella(Map 5)Sheet_0
+  - first:
+      213: 3238315452457112660
+    second: Bella(Map 5)Sheet_1
+  - first:
+      213: 2338233212005199456
+    second: Bella(Map 5)Sheet_2
+  - first:
+      213: -1423031207533065575
+    second: Bella(Map 5)Sheet_3
+  - first:
+      213: -8905282541169515478
+    second: Bella(Map 5)Sheet_4
+  - first:
+      213: 3632814541802608401
+    second: Bella(Map 5)Sheet_5
+  - first:
+      213: -6410368594026804290
+    second: Bella(Map 5)Sheet_6
+  - first:
+      213: -8044330558277678097
+    second: Bella(Map 5)Sheet_7
+  - first:
+      213: -2849168456621466788
+    second: Bella(Map 5)Sheet_8
+  - first:
+      213: 1291089522000984926
+    second: Bella(Map 5)Sheet_9
+  - first:
+      213: -775761990095498778
+    second: Bella(Map 5)Sheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 251
+        width: 63
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7d22be056a6bd00800000000000000
+      internalID: 988160034726926320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 251
+        width: 64
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4545d562fbec0fc20800000000000000
+      internalID: 3238315452457112660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 251
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e2793c7b2137020800000000000000
+      internalID: 2338233212005199456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 248
+        width: 63
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a42b208a0604ce0800000000000000
+      internalID: -1423031207533065575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 84
+        width: 79
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a246a1506b41a6480800000000000000
+      internalID: -8905282541169515478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 125
+        width: 63
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117940b04995a6230800000000000000
+      internalID: 3632814541802608401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 125
+        width: 63
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb46b13abbc907a0800000000000000
+      internalID: -6410368594026804290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 125
+        width: 65
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb0a0a5afbcc5090800000000000000
+      internalID: -8044330558277678097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b54dd5268b578d0800000000000000
+      internalID: -2849168456621466788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 28
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bf81c641fdae110800000000000000
+      internalID: 1291089522000984926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bella(Map 5)Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 81
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e19b168490fb35f0800000000000000
+      internalID: -775761990095498778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bella(Map 5)Sheet_0: 988160034726926320
+      Bella(Map 5)Sheet_1: 3238315452457112660
+      Bella(Map 5)Sheet_10: -775761990095498778
+      Bella(Map 5)Sheet_2: 2338233212005199456
+      Bella(Map 5)Sheet_3: -1423031207533065575
+      Bella(Map 5)Sheet_4: -8905282541169515478
+      Bella(Map 5)Sheet_5: 3632814541802608401
+      Bella(Map 5)Sheet_6: -6410368594026804290
+      Bella(Map 5)Sheet_7: -8044330558277678097
+      Bella(Map 5)Sheet_8: -2849168456621466788
+      Bella(Map 5)Sheet_9: 1291089522000984926
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

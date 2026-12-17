@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 3c1172c601c6b6041a3a18e51ddff9ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8038647990248508638
+    second: sGolemS2Death_13_0
+  - first:
+      213: 8045031036430061453
+    second: sGolemS2Death_13_1
+  - first:
+      213: -7087160037159833110
+    second: sGolemS2Death_13_2
+  - first:
+      213: -8400062235261511523
+    second: sGolemS2Death_13_3
+  - first:
+      213: -1630759997851439861
+    second: sGolemS2Death_13_4
+  - first:
+      213: -1817096313836666106
+    second: sGolemS2Death_13_5
+  - first:
+      213: -7650399233132640314
+    second: sGolemS2Death_13_6
+  - first:
+      213: 6073827397473683076
+    second: sGolemS2Death_13_7
+  - first:
+      213: 6802615435813162227
+    second: sGolemS2Death_13_8
+  - first:
+      213: -6711485959952298664
+    second: sGolemS2Death_13_9
+  - first:
+      213: 1011537928788962286
+    second: sGolemS2Death_13_10
+  - first:
+      213: 2347556445107644050
+    second: sGolemS2Death_13_11
+  - first:
+      213: -7333695207408551998
+    second: sGolemS2Death_13_12
+  - first:
+      213: 4148813594158430903
+    second: sGolemS2Death_13_13
+  - first:
+      213: 2503534017368738921
+    second: sGolemS2Death_13_14
+  - first:
+      213: 3473902499115280654
+    second: sGolemS2Death_13_15
+  - first:
+      213: -8915549886192292498
+    second: sGolemS2Death_13_16
+  - first:
+      213: -4139786965048214910
+    second: sGolemS2Death_13_17
+  - first:
+      213: 151049686015244021
+    second: sGolemS2Death_13_18
+  - first:
+      213: 1537724635782570914
+    second: sGolemS2Death_13_19
+  - first:
+      213: 6077884163852914049
+    second: sGolemS2Death_13_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sGolemS2Death_13_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 111
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22374d25e3cf07090800000000000000
+      internalID: -8038647990248508638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 109
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f086d6a11b5af60800000000000000
+      internalID: 8045031036430061453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_2
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae17ebede7955ad90800000000000000
+      internalID: -7087160037159833110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98501807ebfc6b80800000000000000
+      internalID: -8400062235261511523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 73
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0de52e0c606e59e0800000000000000
+      internalID: -1630759997851439861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_5
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 78
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603081ba78068c6e0800000000000000
+      internalID: -1817096313836666106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c745375e6254d590800000000000000
+      internalID: -7650399233132640314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_7
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486447566d19a4450800000000000000
+      internalID: 6073827397473683076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_8
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc8b3372beb76e50800000000000000
+      internalID: 6802615435813162227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 52
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d850214130cd2a0800000000000000
+      internalID: -6711485959952298664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 50
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebec4a0364b90e00800000000000000
+      internalID: 1011537928788962286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296e1d02622349020800000000000000
+      internalID: 2347556445107644050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_12
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7bd6f701b793a90800000000000000
+      internalID: -7333695207408551998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_13
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baff178bfb839930800000000000000
+      internalID: 4148813594158430903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_14
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 42
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cce5cace65eb220800000000000000
+      internalID: 2503534017368738921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_15
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09ab1cdae7c53030800000000000000
+      internalID: 3473902499115280654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_16
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 72
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6deb387d9a954480800000000000000
+      internalID: -8915549886192292498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_17
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a328650b58c86c0800000000000000
+      internalID: -4139786965048214910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f67f5e93e2a81200800000000000000
+      internalID: 151049686015244021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3ef26b868175510800000000000000
+      internalID: 1537724635782570914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sGolemS2Death_13_20
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dcc6ce17bf85450800000000000000
+      internalID: 6077884163852914049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sGolemS2Death_13_0: -8038647990248508638
+      sGolemS2Death_13_1: 8045031036430061453
+      sGolemS2Death_13_10: 1011537928788962286
+      sGolemS2Death_13_11: 2347556445107644050
+      sGolemS2Death_13_12: -7333695207408551998
+      sGolemS2Death_13_13: 4148813594158430903
+      sGolemS2Death_13_14: 2503534017368738921
+      sGolemS2Death_13_15: 3473902499115280654
+      sGolemS2Death_13_16: -8915549886192292498
+      sGolemS2Death_13_17: -4139786965048214910
+      sGolemS2Death_13_18: 151049686015244021
+      sGolemS2Death_13_19: 1537724635782570914
+      sGolemS2Death_13_2: -7087160037159833110
+      sGolemS2Death_13_20: 6077884163852914049
+      sGolemS2Death_13_3: -8400062235261511523
+      sGolemS2Death_13_4: -1630759997851439861
+      sGolemS2Death_13_5: -1817096313836666106
+      sGolemS2Death_13_6: -7650399233132640314
+      sGolemS2Death_13_7: 6073827397473683076
+      sGolemS2Death_13_8: 6802615435813162227
+      sGolemS2Death_13_9: -6711485959952298664
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

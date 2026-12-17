@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: 4d396e4a7bb1fe145a0bcad72444e8cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1074310468480846458
+    second: Gresha(Map 1)Sheet_0
+  - first:
+      213: 3632154900242259624
+    second: Gresha(Map 1)Sheet_1
+  - first:
+      213: 7141413483667464240
+    second: Gresha(Map 1)Sheet_2
+  - first:
+      213: 7092381615402612821
+    second: Gresha(Map 1)Sheet_3
+  - first:
+      213: 2619584143662391328
+    second: Gresha(Map 1)Sheet_4
+  - first:
+      213: 8522330805784373464
+    second: Gresha(Map 1)Sheet_5
+  - first:
+      213: -7633426964672051000
+    second: Gresha(Map 1)Sheet_6
+  - first:
+      213: 4329402804642393492
+    second: Gresha(Map 1)Sheet_7
+  - first:
+      213: -6780261717790359120
+    second: Gresha(Map 1)Sheet_8
+  - first:
+      213: -8640834533310049496
+    second: Gresha(Map 1)Sheet_9
+  - first:
+      213: 252836932374418720
+    second: Gresha(Map 1)Sheet_10
+  - first:
+      213: 881519749324067794
+    second: Gresha(Map 1)Sheet_11
+  - first:
+      213: -4507771481765502587
+    second: Gresha(Map 1)Sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ac84cdda7b8ee00800000000000000
+      internalID: 1074310468480846458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 360
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae522643a1086230800000000000000
+      internalID: 3632154900242259624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 360
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0302f200ab56b1360800000000000000
+      internalID: 7141413483667464240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 360
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558759d80833d6260800000000000000
+      internalID: 7092381615402612821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0202e3646e1aa5420800000000000000
+      internalID: 2619584143662391328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 240
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d86521f6b6654670800000000000000
+      internalID: 8522330805784373464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 240
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c885d78e9e901690800000000000000
+      internalID: -7633426964672051000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 240
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d2a44a9e0251c30800000000000000
+      internalID: 4329402804642393492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b10dea14eba7e1a0800000000000000
+      internalID: -6780261717790359120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 120
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8235027e5c6951880800000000000000
+      internalID: -8640834533310049496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 120
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025d644b9d1428300800000000000000
+      internalID: 252836932374418720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 120
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3d3f0aa89cb3c00800000000000000
+      internalID: 881519749324067794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gresha(Map 1)Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 166
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5812bb478bd2171c0800000000000000
+      internalID: -4507771481765502587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 39a2d294492b68c4f8e0c961b747e6bf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":166.0,"y":120.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Gresha(Map 1)Sheet_0: 1074310468480846458
+      Gresha(Map 1)Sheet_1: 3632154900242259624
+      Gresha(Map 1)Sheet_10: 252836932374418720
+      Gresha(Map 1)Sheet_11: 881519749324067794
+      Gresha(Map 1)Sheet_12: -4507771481765502587
+      Gresha(Map 1)Sheet_2: 7141413483667464240
+      Gresha(Map 1)Sheet_3: 7092381615402612821
+      Gresha(Map 1)Sheet_4: 2619584143662391328
+      Gresha(Map 1)Sheet_5: 8522330805784373464
+      Gresha(Map 1)Sheet_6: -7633426964672051000
+      Gresha(Map 1)Sheet_7: 4329402804642393492
+      Gresha(Map 1)Sheet_8: -6780261717790359120
+      Gresha(Map 1)Sheet_9: -8640834533310049496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

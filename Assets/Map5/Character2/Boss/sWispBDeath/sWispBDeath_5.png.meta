@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 978b338f6f22e4e4eb202dd17e7d880b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9207920676557011739
+    second: sWispBDeath_5_0
+  - first:
+      213: -3499703543508757946
+    second: sWispBDeath_5_1
+  - first:
+      213: -6406285197218129672
+    second: sWispBDeath_5_2
+  - first:
+      213: -658237021253767832
+    second: sWispBDeath_5_3
+  - first:
+      213: -3076607066748236469
+    second: sWispBDeath_5_4
+  - first:
+      213: 1898182403897470222
+    second: sWispBDeath_5_5
+  - first:
+      213: -3349075527961543536
+    second: sWispBDeath_5_6
+  - first:
+      213: 2444748548891488906
+    second: sWispBDeath_5_7
+  - first:
+      213: 7495718499571165171
+    second: sWispBDeath_5_8
+  - first:
+      213: -5617513751330300378
+    second: sWispBDeath_5_9
+  - first:
+      213: -8797336964077511892
+    second: sWispBDeath_5_10
+  - first:
+      213: 7176963415041924515
+    second: sWispBDeath_5_11
+  - first:
+      213: -2703272084585684840
+    second: sWispBDeath_5_12
+  - first:
+      213: 4041413414582466085
+    second: sWispBDeath_5_13
+  - first:
+      213: 6969658711889488851
+    second: sWispBDeath_5_14
+  - first:
+      213: 5622859681773057908
+    second: sWispBDeath_5_15
+  - first:
+      213: 636501019846157640
+    second: sWispBDeath_5_16
+  - first:
+      213: 4198000878092191931
+    second: sWispBDeath_5_17
+  - first:
+      213: 4084054927171595553
+    second: sWispBDeath_5_18
+  - first:
+      213: 1390976322838022464
+    second: sWispBDeath_5_19
+  - first:
+      213: 6084675281287462800
+    second: sWispBDeath_5_20
+  - first:
+      213: 8506722792944705524
+    second: sWispBDeath_5_21
+  - first:
+      213: -2384411572193279849
+    second: sWispBDeath_5_22
+  - first:
+      213: -8549602909525393535
+    second: sWispBDeath_5_23
+  - first:
+      213: 340040390876369310
+    second: sWispBDeath_5_24
+  - first:
+      213: -6342356246600720103
+    second: sWispBDeath_5_25
+  - first:
+      213: -1820216173105201595
+    second: sWispBDeath_5_26
+  - first:
+      213: 7378699832317676077
+    second: sWispBDeath_5_27
+  - first:
+      213: 8331300308140781394
+    second: sWispBDeath_5_28
+  - first:
+      213: 6462360133506451368
+    second: sWispBDeath_5_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sWispBDeath_5_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 116
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e448d92ee4e63080800000000000000
+      internalID: -9207920676557011739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 114
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6421cfd5b2e8e6fc0800000000000000
+      internalID: -3499703543508757946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_2
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 134
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f858f91e8d4817a0800000000000000
+      internalID: -6406285197218129672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 93
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d682aaae87dd6f0800000000000000
+      internalID: -658237021253767832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_4
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 92
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dc3016c22bd45d0800000000000000
+      internalID: -3076607066748236469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_5
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 89
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0da43fd6d2b75a10800000000000000
+      internalID: 1898182403897470222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 82
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cf5ed2d81b581d0800000000000000
+      internalID: -3349075527961543536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_7
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 59
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8234d53add7de120800000000000000
+      internalID: 2444748548891488906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_8
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 79
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f76347e244260860800000000000000
+      internalID: 7495718499571165171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 64
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ed51b81059a02b0800000000000000
+      internalID: -5617513751330300378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b1fb634a499e580800000000000000
+      internalID: -8797336964077511892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_11
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 39
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad5c876332b99360800000000000000
+      internalID: 7176963415041924515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_12
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 68
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8906a039c5c0c7ad0800000000000000
+      internalID: -2703272084585684840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 45
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526bfa6961cf51830800000000000000
+      internalID: 4041413414582466085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_14
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 30
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db21efeba339b060800000000000000
+      internalID: 6969658711889488851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_15
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 51
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477f2f1e619680e40800000000000000
+      internalID: 5622859681773057908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 50
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845aa132e4e45d800800000000000000
+      internalID: 636501019846157640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 32
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb886718e8b424a30800000000000000
+      internalID: 4198000878092191931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_18
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d2f39615a7da830800000000000000
+      internalID: 4084054927171595553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_19
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 42
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0494dbd889dbd4310800000000000000
+      internalID: 1390976322838022464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_20
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 32
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f3dba2eeb117450800000000000000
+      internalID: 6084675281287462800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_21
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 41
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff10344f43fd0670800000000000000
+      internalID: 8506722792944705524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_22
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 23
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790c619ee4ed8eed0800000000000000
+      internalID: -2384411572193279849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_23
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 33
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fb7179375b95980800000000000000
+      internalID: -8549602909525393535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_24
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 7
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9198731fe018b400800000000000000
+      internalID: 340040390876369310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_25
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 24
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9116262d89c6bf7a0800000000000000
+      internalID: -6342356246600720103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_26
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eb4a3d80b4db6e0800000000000000
+      internalID: -1820216173105201595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_27
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 29
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a87894768666660800000000000000
+      internalID: 7378699832317676077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_28
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 0
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f65d73d79be9370800000000000000
+      internalID: 8331300308140781394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sWispBDeath_5_29
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a74c486d4aeea950800000000000000
+      internalID: 6462360133506451368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sWispBDeath_5_0: -9207920676557011739
+      sWispBDeath_5_1: -3499703543508757946
+      sWispBDeath_5_10: -8797336964077511892
+      sWispBDeath_5_11: 7176963415041924515
+      sWispBDeath_5_12: -2703272084585684840
+      sWispBDeath_5_13: 4041413414582466085
+      sWispBDeath_5_14: 6969658711889488851
+      sWispBDeath_5_15: 5622859681773057908
+      sWispBDeath_5_16: 636501019846157640
+      sWispBDeath_5_17: 4198000878092191931
+      sWispBDeath_5_18: 4084054927171595553
+      sWispBDeath_5_19: 1390976322838022464
+      sWispBDeath_5_2: -6406285197218129672
+      sWispBDeath_5_20: 6084675281287462800
+      sWispBDeath_5_21: 8506722792944705524
+      sWispBDeath_5_22: -2384411572193279849
+      sWispBDeath_5_23: -8549602909525393535
+      sWispBDeath_5_24: 340040390876369310
+      sWispBDeath_5_25: -6342356246600720103
+      sWispBDeath_5_26: -1820216173105201595
+      sWispBDeath_5_27: 7378699832317676077
+      sWispBDeath_5_28: 8331300308140781394
+      sWispBDeath_5_29: 6462360133506451368
+      sWispBDeath_5_3: -658237021253767832
+      sWispBDeath_5_4: -3076607066748236469
+      sWispBDeath_5_5: 1898182403897470222
+      sWispBDeath_5_6: -3349075527961543536
+      sWispBDeath_5_7: 2444748548891488906
+      sWispBDeath_5_8: 7495718499571165171
+      sWispBDeath_5_9: -5617513751330300378
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
